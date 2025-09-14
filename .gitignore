@@ -1,0 +1,4 @@
+data/analyst_ratings_processed.csv
+.DS_STORE
+.idea/
+.venv
